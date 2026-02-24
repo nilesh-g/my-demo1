@@ -14,6 +14,10 @@ public class Calculator {
                 result = num1 + num2;
                 System.out.println(num1 + " + " + num2 + " = " + result);
                 break;
+            case 2:
+                result = num1 - num2;
+                System.out.println(num1 + " - " + num2 + " = " + result);
+                break;
         }
         System.out.println("Bye!");
    }
